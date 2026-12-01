@@ -2639,6 +2639,17 @@
         "breadcrumb": "Weekly Updates",
         "children": [],
         "isSection": true,
+        "modified": "2026-12-01T09:43:00-06:00",
+        "tags": [],
+        "title": "Fall '26 Week 14",
+        "uri": "/cc410/x-weekly-updates/week14/index.html",
+        "weight": 140,
+        "wordCount": 961
+      },
+      {
+        "breadcrumb": "Weekly Updates",
+        "children": [],
+        "isSection": true,
         "modified": "2026-01-19T10:58:09-06:00",
         "tags": [],
         "title": "CC 7XX Updates",
