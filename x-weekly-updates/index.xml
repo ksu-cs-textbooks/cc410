@@ -6,7 +6,7 @@
     <description>Information for Current Students!&#xA;Previous Semesters Are Here</description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Tue, 01 Dec 2026 09:43:00 -0600</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 12:39:53 -0600</lastBuildDate>
     <atom:link href="https://textbooks.cs.ksu.edu/cc410/x-weekly-updates/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Fall &#39;26 Week 1</title>
@@ -70,6 +70,13 @@
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>https://textbooks.cs.ksu.edu/cc410/x-weekly-updates/week14/index.html</guid>
       <description>Resources Slides Edited Transcript [00:00] Hello and welcome to the week 14 announcements video for CC 410 in fall 2026. We are getting close to the end of the semester, so this week you should be scheduling your fourth final project meeting. This is the last final project meeting before you actually turn in your final project. There’s also the second concept quiz of the semester, which is due at the end of this week. Make sure you get that done on Canvas. It needs a couple of hours to work on, so set aside enough time to complete it.</description>
+    </item>
+    <item>
+      <title>Fall &#39;26 Week 15</title>
+      <link>https://textbooks.cs.ksu.edu/cc410/x-weekly-updates/week15/index.html</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://textbooks.cs.ksu.edu/cc410/x-weekly-updates/week15/index.html</guid>
+      <description>Resources Slides Edited Transcript [00:00] Hello and welcome to the week 15 announcements video for CC410 in fall 2026. We are just about done with the class, so this week you should be working on the last really big project in the class, which is the validation and serialization milestone in the restaurant project. And then also, I want you to keep working on your final project so that you’re getting that done by the end of next week. So really, that’s it. After you get that milestone turned in, there’s just a textbook extras quiz, and then by the end of finals week, which is December 18th, you should be turning in your final project.</description>
     </item>
     <item>
       <title>CC 7XX Updates</title>

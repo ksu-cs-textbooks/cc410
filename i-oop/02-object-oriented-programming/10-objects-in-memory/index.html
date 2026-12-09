@@ -34,27 +34,27 @@
     <link href="/cc410/i-oop/02-object-oriented-programming/10-objects-in-memory/index.print.html" rel="alternate" type="text/html" title="Objects in Memory :: CC 410 Textbook">
     <link href="/cc410/i-oop/02-object-oriented-programming/10-objects-in-memory/tele.html" rel="alternate" type="text/html" title="Objects in Memory :: CC 410 Textbook">
     <link href="/cc410/i-oop/02-object-oriented-programming/10-objects-in-memory/embed.html" rel="alternate" type="text/html" title="Objects in Memory :: CC 410 Textbook">
-    <link href="/cc410/images/favicon.ico?1796139843" rel="icon" type="image/x-icon" sizes="any">
-    <link href="/cc410/css/auto-complete/auto-complete.min.css?1796139843" rel="stylesheet">
-    <script src="/cc410/js/auto-complete/auto-complete.min.js?1796139843" defer></script>
-    <script src="/cc410/js/search-lunr.min.js?1796139843" defer></script>
-    <script src="/cc410/js/search.min.js?1796139843" defer></script>
+    <link href="/cc410/images/favicon.ico?1796841654" rel="icon" type="image/x-icon" sizes="any">
+    <link href="/cc410/css/auto-complete/auto-complete.min.css?1796841654" rel="stylesheet">
+    <script src="/cc410/js/auto-complete/auto-complete.min.js?1796841654" defer></script>
+    <script src="/cc410/js/search-lunr.min.js?1796841654" defer></script>
+    <script src="/cc410/js/search.min.js?1796841654" defer></script>
     <script>
       window.relearn = window.relearn || {};
-      window.relearn.index_js_url="/cc410/searchindex.en.js?1796139843";
+      window.relearn.index_js_url="/cc410/searchindex.en.js?1796841654";
     </script>
-    <script src="/cc410/js/lunr/lunr.min.js?1796139843" defer></script>
-    <script src="/cc410/js/lunr/lunr.stemmer.support.min.js?1796139843" defer></script>
-    <script src="/cc410/js/lunr/lunr.multi.min.js?1796139843" defer></script>
-    <script src="/cc410/js/lunr/lunr.en.min.js?1796139843" defer></script>
+    <script src="/cc410/js/lunr/lunr.min.js?1796841654" defer></script>
+    <script src="/cc410/js/lunr/lunr.stemmer.support.min.js?1796841654" defer></script>
+    <script src="/cc410/js/lunr/lunr.multi.min.js?1796841654" defer></script>
+    <script src="/cc410/js/lunr/lunr.en.min.js?1796841654" defer></script>
     <script>
       window.relearn = window.relearn || {};
       window.relearn.contentLangs=['en'];
     </script>
-    <link href="/cc410/fonts/fontawesome/css/fontawesome-all.min.css?1796139843" rel="stylesheet" media="print" onload="this.media='all';this.onload=null;"><noscript><link href="/cc410/fonts/fontawesome/css/fontawesome-all.min.css?1796139843" rel="stylesheet"></noscript>
-    <link href="/cc410/css/perfect-scrollbar/perfect-scrollbar.min.css?1796139843" rel="stylesheet">
-    <link href="/cc410/css/theme.min.css?1796139843" rel="stylesheet">
-    <link href="/cc410/css/format-html.min.css?1796139843" rel="stylesheet" id="R-format-style">
+    <link href="/cc410/fonts/fontawesome/css/fontawesome-all.min.css?1796841654" rel="stylesheet" media="print" onload="this.media='all';this.onload=null;"><noscript><link href="/cc410/fonts/fontawesome/css/fontawesome-all.min.css?1796841654" rel="stylesheet"></noscript>
+    <link href="/cc410/css/perfect-scrollbar/perfect-scrollbar.min.css?1796841654" rel="stylesheet">
+    <link href="/cc410/css/theme.min.css?1796841654" rel="stylesheet">
+    <link href="/cc410/css/format-html.min.css?1796841654" rel="stylesheet" id="R-format-style">
     <script>
       window.relearn = window.relearn || {};
       // configuration
@@ -113,7 +113,7 @@
       window.relearn.initVariant();
       window.relearn.markVariant();
     </script>
-    <link href="/cc410/css/custom.css?1796139843" rel="stylesheet">
+    <link href="/cc410/css/custom.css?1796841654" rel="stylesheet">
   </head>
   <body class="mobile-support html" data-url="/cc410/i-oop/02-object-oriented-programming/10-objects-in-memory/index.html">
     <div id="R-body" class="default-animation">
@@ -172,20 +172,20 @@
 <h1 id="objects-in-memory">Objects in Memory</h1>
 
 <p>We often talk about the <strong><em>class</em></strong> as a <em>blueprint</em> for an <strong><em>object</em></strong>.  This is because classes define what properties and methods an object should have, in the form of a <strong><em>constructor</em></strong>.  Consider this class representing a planet:</p>
-<div class="tab-panel" data-tab-group="f7670dfd895f4452eaaddd6337987256">
+<div class="tab-panel" data-tab-group="b0d06aabfe188ad95165ebe1d4147b82">
   <div class="tab-nav">
     <div class="tab-nav-title">&#8203;</div>
     <button
       data-tab-item="java"
       class="tab-nav-button tab-panel-style cstyle initial active" tabindex="-1"
-      onclick="switchTab('f7670dfd895f4452eaaddd6337987256','java')"
+      onclick="switchTab('b0d06aabfe188ad95165ebe1d4147b82','java')"
     >
       <span class="tab-nav-text">Java</span>
     </button>
     <button
       data-tab-item="python"
       class="tab-nav-button tab-panel-style cstyle initial"
-      onclick="switchTab('f7670dfd895f4452eaaddd6337987256','python')"
+      onclick="switchTab('b0d06aabfe188ad95165ebe1d4147b82','python')"
     >
       <span class="tab-nav-text">Python</span>
     </button>
@@ -236,20 +236,20 @@
   </div>
 </div>
 <p>It describes a planet as having a mass and a radius, which will be stored as the ratio of this planet&rsquo;s attribute compared to Earth. We can create a specific planet by invoking its constructor, i.e.:</p>
-<div class="tab-panel" data-tab-group="08a5f66cf9663dfdee9c47fa6d87bab5">
+<div class="tab-panel" data-tab-group="d480556df72be326ae7e73383a1bd823">
   <div class="tab-nav">
     <div class="tab-nav-title">&#8203;</div>
     <button
       data-tab-item="java"
       class="tab-nav-button tab-panel-style cstyle initial active" tabindex="-1"
-      onclick="switchTab('08a5f66cf9663dfdee9c47fa6d87bab5','java')"
+      onclick="switchTab('d480556df72be326ae7e73383a1bd823','java')"
     >
       <span class="tab-nav-text">Java</span>
     </button>
     <button
       data-tab-item="python"
       class="tab-nav-button tab-panel-style cstyle initial"
-      onclick="switchTab('08a5f66cf9663dfdee9c47fa6d87bab5','python')"
+      onclick="switchTab('d480556df72be326ae7e73383a1bd823','python')"
     >
       <span class="tab-nav-text">Python</span>
     </button>
@@ -272,20 +272,20 @@
   </div>
 </div>
 <p>In this example, <code>earth</code> is an <em>instance</em> of the class <code>Planet</code>.  We can create other instances, i.e.</p>
-<div class="tab-panel" data-tab-group="180e46512865ba22ac3faa302c84e1ab">
+<div class="tab-panel" data-tab-group="c64e9f656e317098fd799d538f719311">
   <div class="tab-nav">
     <div class="tab-nav-title">&#8203;</div>
     <button
       data-tab-item="java"
       class="tab-nav-button tab-panel-style cstyle initial active" tabindex="-1"
-      onclick="switchTab('180e46512865ba22ac3faa302c84e1ab','java')"
+      onclick="switchTab('c64e9f656e317098fd799d538f719311','java')"
     >
       <span class="tab-nav-text">Java</span>
     </button>
     <button
       data-tab-item="python"
       class="tab-nav-button tab-panel-style cstyle initial"
-      onclick="switchTab('180e46512865ba22ac3faa302c84e1ab','python')"
+      onclick="switchTab('c64e9f656e317098fd799d538f719311','python')"
     >
       <span class="tab-nav-text">Python</span>
     </button>
@@ -308,20 +308,20 @@
   </div>
 </div>
 <p>We can even create a <code>Planet</code> instance to represent one of the exoplanets discovered by <a href="https://www.nasa.gov/tess-transiting-exoplanet-survey-satellite" rel="external" target="_blank" title="Transiting Extoplanet Survey Satelite">NASA’s TESS</a>:</p>
-<div class="tab-panel" data-tab-group="2cb3cb3c6b464ecab0835596df1813f9">
+<div class="tab-panel" data-tab-group="c53bafed0de6c040c9b4cb72e23014d6">
   <div class="tab-nav">
     <div class="tab-nav-title">&#8203;</div>
     <button
       data-tab-item="java"
       class="tab-nav-button tab-panel-style cstyle initial active" tabindex="-1"
-      onclick="switchTab('2cb3cb3c6b464ecab0835596df1813f9','java')"
+      onclick="switchTab('c53bafed0de6c040c9b4cb72e23014d6','java')"
     >
       <span class="tab-nav-text">Java</span>
     </button>
     <button
       data-tab-item="python"
       class="tab-nav-button tab-panel-style cstyle initial"
-      onclick="switchTab('2cb3cb3c6b464ecab0835596df1813f9','python')"
+      onclick="switchTab('c53bafed0de6c040c9b4cb72e23014d6','python')"
     >
       <span class="tab-nav-text">Python</span>
     </button>
@@ -344,20 +344,20 @@
   </div>
 </div>
 <p>Let&rsquo;s think more deeply about the idea of a class as a blueprint.  A blueprint for what, exactly?  For one thing, it serves to describe the <em>state</em> of the object, and helps us label that state.  If we were to check the radius of our variable <code>mars</code>, we would access the getter for the <code>radius</code> field:</p>
-<div class="tab-panel" data-tab-group="39f227afd6448991509669fac91255d1">
+<div class="tab-panel" data-tab-group="81c26f5988b0a440fa405258097f8686">
   <div class="tab-nav">
     <div class="tab-nav-title">&#8203;</div>
     <button
       data-tab-item="java"
       class="tab-nav-button tab-panel-style cstyle initial active" tabindex="-1"
-      onclick="switchTab('39f227afd6448991509669fac91255d1','java')"
+      onclick="switchTab('81c26f5988b0a440fa405258097f8686','java')"
     >
       <span class="tab-nav-text">Java</span>
     </button>
     <button
       data-tab-item="python"
       class="tab-nav-button tab-panel-style cstyle initial"
-      onclick="switchTab('39f227afd6448991509669fac91255d1','python')"
+      onclick="switchTab('81c26f5988b0a440fa405258097f8686','python')"
     >
       <span class="tab-nav-text">Python</span>
     </button>
@@ -386,20 +386,20 @@
 <h2 id="static-modifier">Static Modifier</h2>
 <p>You might have wondered how the <code>static</code> modifier plays into objects.  Essentially, the <code>static</code> keyword indicates the field or method it modifies <em>exists in only one memory location</em>.  I.e. a static field references the <em>same</em> memory location for all objects that possess it.</p>
 <p>Consider this simple example class:</p>
-<div class="tab-panel" data-tab-group="26bdd9502322e5750a13cfa7aa945a1c">
+<div class="tab-panel" data-tab-group="740bf5e400d8e61b7b6bb1c9a1f93dc2">
   <div class="tab-nav">
     <div class="tab-nav-title">&#8203;</div>
     <button
       data-tab-item="java"
       class="tab-nav-button tab-panel-style cstyle initial active" tabindex="-1"
-      onclick="switchTab('26bdd9502322e5750a13cfa7aa945a1c','java')"
+      onclick="switchTab('740bf5e400d8e61b7b6bb1c9a1f93dc2','java')"
     >
       <span class="tab-nav-text">Java</span>
     </button>
     <button
       data-tab-item="python"
       class="tab-nav-button tab-panel-style cstyle initial"
-      onclick="switchTab('26bdd9502322e5750a13cfa7aa945a1c','python')"
+      onclick="switchTab('740bf5e400d8e61b7b6bb1c9a1f93dc2','python')"
     >
       <span class="tab-nav-text">Python</span>
     </button>
@@ -437,20 +437,20 @@
 </div>
 <p>Notice that the Java language uses the <code>static</code> keyword for fields, whereas in Python the field is simply defined outside of the constructor, and only attached to the class name and not <code>self</code>.</p>
 <p>We can also create a couple of instances:</p>
-<div class="tab-panel" data-tab-group="046d835ddbead97a9c897f9a1ab57272">
+<div class="tab-panel" data-tab-group="d13eb31134e3b4a9647cc1b32159a513">
   <div class="tab-nav">
     <div class="tab-nav-title">&#8203;</div>
     <button
       data-tab-item="java"
       class="tab-nav-button tab-panel-style cstyle initial active" tabindex="-1"
-      onclick="switchTab('046d835ddbead97a9c897f9a1ab57272','java')"
+      onclick="switchTab('d13eb31134e3b4a9647cc1b32159a513','java')"
     >
       <span class="tab-nav-text">Java</span>
     </button>
     <button
       data-tab-item="python"
       class="tab-nav-button tab-panel-style cstyle initial"
-      onclick="switchTab('046d835ddbead97a9c897f9a1ab57272','python')"
+      onclick="switchTab('d13eb31134e3b4a9647cc1b32159a513','python')"
     >
       <span class="tab-nav-text">Python</span>
     </button>
@@ -776,6 +776,7 @@
             <li class="" data-nav-id="/cc410/x-weekly-updates/week10/index.html"><a class="padding" href="/cc410/x-weekly-updates/week10/index.html">10. Fall &#39;26 Week 10</a></li>
             <li class="" data-nav-id="/cc410/x-weekly-updates/week12/index.html"><a class="padding" href="/cc410/x-weekly-updates/week12/index.html">12. Fall &#39;26 Week 12</a></li>
             <li class="" data-nav-id="/cc410/x-weekly-updates/week14/index.html"><a class="padding" href="/cc410/x-weekly-updates/week14/index.html">14. Fall &#39;26 Week 14</a></li>
+            <li class="" data-nav-id="/cc410/x-weekly-updates/week15/index.html"><a class="padding" href="/cc410/x-weekly-updates/week15/index.html">15. Fall &#39;26 Week 15</a></li>
             <li class="" data-nav-id="/cc410/x-weekly-updates/cc7xx/index.html"><a class="padding" href="/cc410/x-weekly-updates/cc7xx/index.html">CC 7XX Updates</a></li></ul></li>
             <li class="" data-nav-id="/cc410/z-examples/index.html"><input type="checkbox" id="R-section-e095baae70451690f717ed79b3e70267" aria-controls="R-subsections-e095baae70451690f717ed79b3e70267"><label for="R-section-e095baae70451690f717ed79b3e70267"><i class="fa-fw fas fa-chevron-right"></i><span class="a11y-only">Submenu Example Projects</span></label><a class="padding" href="/cc410/z-examples/index.html">Example Projects</a><ul id="R-subsections-e095baae70451690f717ed79b3e70267" class="collapsible-menu">
             <li class="" data-nav-id="/cc410/z-examples/00-new-project/index.html"><a class="padding" href="/cc410/z-examples/00-new-project/index.html">0. New Project Checklist</a></li>
@@ -923,8 +924,8 @@
 <p><a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/"><img alt="Creative Commons License" style="border-width:0; margin: .5rem auto" src="https://i.creativecommons.org/l/by-nc-sa/4.0/88x31.png" /></a><br />This work is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/">Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.</a> See <a href="https://core.cs.ksu.edu/license">License & Attribution</a> for details.</p></div>
       </div>
     </aside>
-    <script src="/cc410/js/clipboard/clipboard.min.js?1796139843" defer></script>
-    <script src="/cc410/js/perfect-scrollbar/perfect-scrollbar.min.js?1796139843" defer></script>
-    <script src="/cc410/js/theme.min.js?1796139843" defer></script>
+    <script src="/cc410/js/clipboard/clipboard.min.js?1796841654" defer></script>
+    <script src="/cc410/js/perfect-scrollbar/perfect-scrollbar.min.js?1796841654" defer></script>
+    <script src="/cc410/js/theme.min.js?1796841654" defer></script>
   </body>
 </html>

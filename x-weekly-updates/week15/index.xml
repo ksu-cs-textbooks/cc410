@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Fall &#39;26 Week 15 :: CC 410 Textbook</title>
+    <link>https://textbooks.cs.ksu.edu/cc410/x-weekly-updates/week15/index.html</link>
+    <description>Resources Slides Edited Transcript [00:00] Hello and welcome to the week 15 announcements video for CC410 in fall 2026. We are just about done with the class, so this week you should be working on the last really big project in the class, which is the validation and serialization milestone in the restaurant project. And then also, I want you to keep working on your final project so that you’re getting that done by the end of next week. So really, that’s it. After you get that milestone turned in, there’s just a textbook extras quiz, and then by the end of finals week, which is December 18th, you should be turning in your final project.</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <atom:link href="https://textbooks.cs.ksu.edu/cc410/x-weekly-updates/week15/index.xml" rel="self" type="application/rss+xml" />
+  </channel>
+</rss>
